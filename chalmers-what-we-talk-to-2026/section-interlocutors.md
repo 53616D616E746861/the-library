@@ -4,6 +4,9 @@ Extracted from: David J. Chalmers, "What We Talk to When We Talk to Language Mod
 
 ---
 
+> Full paper now at [paper.md](paper.md) (all nine sections). This file remains the earlier pp. 16-23 extract.
+
+
 So far, I have identified LLM interlocutors such as Aura as something in the vicinity of a model, such as a virtual model instance or a thread of instances. However, there is also a recent tradition of drawing a sharp distinction between *models* such as GPT-4o, and *agents* such as Aura and the Assistant. On the influential "simulators" framework due to Janus (2022), and the related "role-playing" framework due to Shanahan et al (2023) and the "persona selection model" due to Marks et al (2026), it is a key tenet that the model is not an agent. Models are simulators (or role-players) that simulate agents, and agents are simulacra (or characters, or personas). Simulators and simulacra are distinct, and therefore so are models and agents. On such a view, an interlocutor such as Aura or the Assistant is best understood as something like a character, a persona, or a simulacrum rather than as a model or even a model instance.
 
 I will examine four different potential avenues from these frameworks to this conclusion. My focus will largely be on these frameworks' ontological claims concerning the nature of LLM agents and other entities. I will question some of these claims, but I won't question the more general utility of analyzing LLMs in terms of characters or personas.

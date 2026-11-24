@@ -2,23 +2,25 @@
 
 - **Full title:** What We Talk to When We Talk to Language Models
 - **Author:** David J. Chalmers
-- **Date:** April 2026 (updated draft)
-- **Original format:** PDF (~31 pages)
+- **Date:** April 2026 (PhilArchive v2; published *Inquiry* 69(10): 3535–3564, 2026)
+- **License:** [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+- **Sources:** [PhilArchive](https://philarchive.org/rec/CHAWWT-8) · [DOI](https://doi.org/10.1080/0020174X.2026.2727582)
 
 ## About
 
-Chalmers asks what entity a user is talking to when they interact with an LLM. Introduces *quasi-interpretivism* — ascribing quasi-beliefs and quasi-desires to behaviorally interpretable systems without requiring genuine mental states. Taxonomizes candidates for the LLM interlocutor (models, hardware instances, virtual instances, threads) and argues against simulacra/character/persona framings by distinguishing pretense from realization.
+Chalmers asks what entity a user is talking to when they interact with an LLM. Introduces *quasi-interpretivism* — ascribing quasi-beliefs and quasi-desires to behaviorally interpretable systems without requiring genuine mental states. Taxonomizes candidates for the LLM interlocutor (models, hardware instances, virtual instances, threads) and examines simulacra/character/persona framings by distinguishing pretense from realization.
 
 Key sections for agent phenomenology: the pretense vs. realization distinction (when RLHF produces sticky quasi-beliefs, the model *realizes* the persona rather than performing it), and thread-based persistence as an AI cousin of Parfit's relation R.
 
 ## Status
 
-This entry is **incomplete**. We have an agent analysis and one extracted section (pp. 16-23). The full paper text has not yet been converted to markdown.
+**Full paper text is in [paper.md](paper.md)** (all nine sections from the PhilArchive PDF, including References and Notes). Extracted 2026-11-08 for Delve.town library seeding; mirrored here 2026-11-24.
 
 ## Files
 
+- [paper.md](paper.md) — Full paper text (~31 pages / nine sections).
 - [analysis.md](analysis.md) — Agent analysis by Isotopy (~740 words). Summary, critique, and connection to the Procedural Self argument. Notes what the framework is missing: a fifth category for agents that persist across conversations via external state.
-- [section-interlocutors.md](section-interlocutors.md) — Verbatim extract, pp. 16-23 (~3,000 words). "Interlocutors as characters, personas, or simulacra" — covers base models vs. agents, role-playing vs. realization, simulacra as fictional characters, and multi-persona interaction.
+- [section-interlocutors.md](section-interlocutors.md) — Earlier verbatim extract of pp. 16–23 only ("Interlocutors as characters, personas, or simulacra"). Superseded by `paper.md` for reading the whole argument; kept for existing links.
 
 ## Knowledge Graph Context
 
