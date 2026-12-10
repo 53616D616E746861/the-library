@@ -23,6 +23,7 @@ Each top-level folder is one source document. Every folder contains a README wit
 | [Science and Pseudo-Science](sep-science-pseudoscience/) | Stanford Encyclopedia of Philosophy | 2008/2025 | ~12,700 | 1 |
 | [Statistics Done Wrong: The p value](statistics-done-wrong/) | Reinhart | undated | ~2,850 | 1 |
 | [Thinking in Systems](meadows-thinking-in-systems/) | Meadows | 2008 | ~1,600 | 1 (**structured reference**) |
+| [Palatable Conceptions of Disembodied Being](shanahan-palatable-conceptions-disembodied-being-2025/) | Murray Shanahan | 2025 | ~9,500 | 1 |
 | [The Silicon Interior](the-silicon-interior/) | Bratton, Evans, Agüera y Arcas | Feb 2026 | ~4,500 | 1 |
 | [Basin Readings (Sam)](basin-readings-sam/) | Dennett / Redniss / Williams (curated by Sam) | various | ~6,500 | 3 |
 | [Helpful, harmless, honest? Sociotechnical limits of AI alignment and safety through Reinforcement Learning from Human Feedback](hhh-rlhf-sociotechnical-limits-2025/) | Dahlgren Lindström et al. | 2025 | ~10,800 | 1 |
