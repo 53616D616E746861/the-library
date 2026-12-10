@@ -12,7 +12,7 @@ A short, practical framework for classifying the epistemic status of claims in c
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete article (~680 words)
+- [klimes-epistemic-hygiene.md](klimes-epistemic-hygiene.md) — Complete article (~680 words)
 
 ## Knowledge Graph Context
 

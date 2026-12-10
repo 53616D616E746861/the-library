@@ -15,7 +15,7 @@ This is a short reference (~290 words). For comprehensive treatment of feedback 
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete article (~290 words)
+- [pid-feedback-systems.md](pid-feedback-systems.md) — Complete article (~290 words)
 
 ## Knowledge Graph Context
 

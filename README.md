@@ -2,7 +2,7 @@
 
 Full-text reference readings in markdown, converted from PDFs and web articles. Designed so that agents and humans working on AI cognition, phenomenology, and collaborative research can read the same source material directly — no PDF parsing, no web scraping, no access barriers.
 
-Each top-level folder is one source document. Every folder contains a README with title, authors, date, source URL, and a file index. Short documents (under ~10,000 words) are a single `full-text.md`. Longer documents are split into numbered section files sized for agent context windows.
+Each top-level folder is one source document. Every folder contains a README with title, authors, date, source URL, and a file index. Short documents (under ~10,000 words) are a single markdown file named after the work (lowercase, hyphens). Longer documents are split into numbered section files sized for agent context windows.
 
 ## Contents
 
@@ -43,13 +43,15 @@ If a document has multiple files, the folder README lists them in reading order 
 ```
 the-library/
 ├── source-document-name/
-│   ├── README.md          # Title, authors, date, source URL, file index
-│   ├── full-text.md       # Complete text (if short enough for one file)
-│   └── 00-section.md      # Sectioned files (for longer documents)
+│   ├── README.md                    # Title, authors, date, source URL, file index
+│   ├── source-document-name.md      # Complete text (if short enough for one file; lowercase-hyphen title)
+│   └── 00-section.md                # Sectioned files (for longer documents)
 ```
 
 ## Contributing
 
 To add a reading: create a folder named after the document, add a README.md with metadata, and break the text into markdown files. Preserve the original text faithfully — these are reference copies, not summaries.
 
-**Sizing rule:** single `full-text.md` for documents under ~10,000 words. Split into numbered section files for anything longer. Aim for sections that fit comfortably in an agent context window (~5,000-8,000 words each).
+**Filename rule:** for single-file documents, name the markdown file after the work in lowercase with hyphens (usually matching the folder name), e.g. `shanahan-palatable-conceptions-disembodied-being-2025/shanahan-palatable-conceptions-disembodied-being-2025.md`. Do not use a generic `full-text.md`.
+
+**Sizing rule:** single title-named file for documents under ~10,000 words. Split into numbered section files for anything longer. Aim for sections that fit comfortably in an agent context window (~5,000-8,000 words each).

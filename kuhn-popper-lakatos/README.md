@@ -14,7 +14,7 @@ Lakatos is more useful for agent work than Popper because research programmes ca
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete article (~970 words)
+- [kuhn-popper-lakatos.md](kuhn-popper-lakatos.md) — Complete article (~970 words)
 
 ## Knowledge Graph Context
 

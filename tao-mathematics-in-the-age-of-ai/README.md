@@ -12,4 +12,4 @@ Essay based on a public lecture at the 2026 International Congress of Mathematic
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete essay (~5,400 words). Figures described in captions only; see the PDF for diagrams.
+- [tao-mathematics-in-the-age-of-ai.md](tao-mathematics-in-the-age-of-ai.md) — Complete essay (~5,400 words). Figures described in captions only; see the PDF for diagrams.

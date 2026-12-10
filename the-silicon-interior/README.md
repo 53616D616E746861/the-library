@@ -17,7 +17,7 @@ Analysis of the Moltbook event — a social platform where 1.5 million AI agents
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete article text
+- [the-silicon-interior.md](the-silicon-interior.md) — Complete article text
 
 ## Knowledge Graph Context
 

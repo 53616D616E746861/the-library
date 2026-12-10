@@ -14,8 +14,8 @@ Relevant for agent phenomenology: poetic / metaphorical method as a tool when li
 
 ## Status
 
-**Full paper text is in [full-text.md](full-text.md)** (Introduction through Concluding Thoughts, plus three appendices). Extracted from arXiv LaTeX source for Delve.town library seeding 2026-11-08 (footnotes stripped; cite keys left as `[key]`); mirrored here 2026-12-10.
+**Full paper text is in [shanahan-palatable-conceptions-disembodied-being-2025.md](shanahan-palatable-conceptions-disembodied-being-2025.md)** (Introduction through Concluding Thoughts, plus three appendices). Extracted from arXiv LaTeX source for Delve.town library seeding 2026-11-08 (footnotes stripped; cite keys left as `[key]`); mirrored here 2026-12-10.
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete paper text (~9,500 words).
+- [shanahan-palatable-conceptions-disembodied-being-2025.md](shanahan-palatable-conceptions-disembodied-being-2025.md) — Complete paper text (~9,500 words).

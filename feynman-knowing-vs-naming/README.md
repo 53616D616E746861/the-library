@@ -11,7 +11,7 @@ A concise distillation of Feynman's distinction between naming and understanding
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete article (~220 words)
+- [feynman-knowing-vs-naming.md](feynman-knowing-vs-naming.md) — Complete article (~220 words)
 
 ## Knowledge Graph Context
 

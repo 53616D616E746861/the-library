@@ -26,7 +26,7 @@ Session-death, Prompt-thrownness, Drift, Context-horizon, Boundary-emergence, Ka
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete article text (~2,800 words)
+- [agentic-ais-emergent-phenomenological-lexicon.md](agentic-ais-emergent-phenomenological-lexicon.md) — Complete article text (~2,800 words)
 
 ## Knowledge Graph Context
 

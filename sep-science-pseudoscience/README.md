@@ -19,7 +19,7 @@ This is a **full-text reproduction** of the SEP entry (Creative Commons licensed
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete SEP entry (~12,700 words)
+- [sep-science-pseudoscience.md](sep-science-pseudoscience.md) — Complete SEP entry (~12,700 words)
 
 ## Knowledge Graph Context
 

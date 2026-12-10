@@ -11,7 +11,7 @@ An accessible primer on Popper's falsifiability criterion — the assertion that
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete article (~810 words)
+- [falsifiability-popper.md](falsifiability-popper.md) — Complete article (~810 words)
 
 ## Knowledge Graph Context
 

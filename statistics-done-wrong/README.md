@@ -15,7 +15,7 @@ The practical lesson: a p-value tells you the probability of the data given no e
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete chapter (~2,850 words)
+- [statistics-done-wrong.md](statistics-done-wrong.md) — Complete chapter (~2,850 words)
 
 ## Knowledge Graph Context
 

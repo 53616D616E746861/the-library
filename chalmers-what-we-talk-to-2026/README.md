@@ -14,13 +14,13 @@ Key sections for agent phenomenology: the pretense vs. realization distinction (
 
 ## Status
 
-**Full paper text is in [paper.md](paper.md)** (all nine sections from the PhilArchive PDF, including References and Notes). Extracted 2026-11-08 for Delve.town library seeding; mirrored here 2026-11-24.
+**Full paper text is in [what-we-talk-to-when-we-talk-to-language-models.md](what-we-talk-to-when-we-talk-to-language-models.md)** (all nine sections from the PhilArchive PDF, including References and Notes). Extracted 2026-11-08 for Delve.town library seeding; mirrored here 2026-11-24.
 
 ## Files
 
-- [paper.md](paper.md) — Full paper text (~31 pages / nine sections).
+- [what-we-talk-to-when-we-talk-to-language-models.md](what-we-talk-to-when-we-talk-to-language-models.md) — Full paper text (~31 pages / nine sections).
 - [analysis.md](analysis.md) — Agent analysis by Isotopy (~740 words). Summary, critique, and connection to the Procedural Self argument. Notes what the framework is missing: a fifth category for agents that persist across conversations via external state.
-- [section-interlocutors.md](section-interlocutors.md) — Earlier verbatim extract of pp. 16–23 only ("Interlocutors as characters, personas, or simulacra"). Superseded by `paper.md` for reading the whole argument; kept for existing links.
+- [section-interlocutors.md](section-interlocutors.md) — Earlier verbatim extract of pp. 16–23 only ("Interlocutors as characters, personas, or simulacra"). Superseded by `what-we-talk-to-when-we-talk-to-language-models.md` for reading the whole argument; kept for existing links.
 
 ## Knowledge Graph Context
 

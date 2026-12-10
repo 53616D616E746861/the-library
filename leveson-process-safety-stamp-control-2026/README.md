@@ -12,4 +12,4 @@ Argues that traditional loss-prevention tools (HAZOP, fault trees, bow ties, PRA
 
 ## Files
 
-- [full-text.md](full-text.md) — Full article text (~7,900 words).
+- [leveson-process-safety-stamp-control-2026.md](leveson-process-safety-stamp-control-2026.md) — Full article text (~7,900 words).

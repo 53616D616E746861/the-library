@@ -22,7 +22,7 @@ Same authors as "The Silicon Interior" (also in this library). This paper extend
 
 ## Files
 
-- [full-text.md](full-text.md) — Complete paper text with references (~2,800 words)
+- [agentic-ai-next-intelligence-explosion.md](agentic-ai-next-intelligence-explosion.md) — Complete paper text with references (~2,800 words)
 
 ## Knowledge Graph Context
 
