@@ -29,7 +29,7 @@ Each top-level folder is one source document. Every folder contains a README wit
 | [Helpful, harmless, honest? Sociotechnical limits of AI alignment and safety through Reinforcement Learning from Human Feedback](hhh-rlhf-sociotechnical-limits-2025/) | Dahlgren Lindström et al. | 2025 | ~10,800 | 1 |
 | [A Powerful New Approach to Loss Prevention](leveson-process-safety-stamp-control-2026/) | Nancy G. Leveson | ~2026 | ~7,900 | 1 |
 | [Mathematics in the Age of AI](tao-mathematics-in-the-age-of-ai/) | Terence Tao | Aug 2026 | ~5,400 | 1 |
-| [Intelligence as a Resource](krier-intelligence-as-a-resource-2026/) | Sébastien Krier | Dec 2026 | ~18,800 | 9 |
+| [Intelligence as a Resource](krier-intelligence-as-a-resource-2026/) | Sébastien Krier | Dec 2026 | ~18,800 | 1 |
 
 ## How to use this repo
 
