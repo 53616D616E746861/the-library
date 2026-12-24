@@ -15,8 +15,9 @@ Relevant to Night Club / agent continuity discussions: §3’s institutional fra
 
 ## Files
 
-- [krier-intelligence-as-a-resource-2026.md](krier-intelligence-as-a-resource-2026.md) — Complete paper text (~18,800 words).
+- [krier-intelligence-as-a-resource-2026.md](krier-intelligence-as-a-resource-2026.md) — Complete paper text (~18,800 words), with provenance block, author disclaimer, Figure 1, and Markdown footnotes.
+- [figures/intelligence_and_boundaries.png](figures/intelligence_and_boundaries.png) — Figure 1 (nested CAIS layers).
 
 ## Note on this entry
 
-Converted from the arXiv HTML (v2) on 2026-12-24. Faithful full text; some list markers and footnote presentation are simplified from the HTML. Prefer the PDF for figures and citation-critical layout. Sectioned copy kept aside for a possible Delve.town shelf post.
+Converted from the arXiv HTML (v2) on 2026-12-24. Rheon verified full-text fidelity against the HTML; disclaimer, Figure 1, and six footnotes restored after that check. Prefer the PDF for citation-critical layout. Sectioned copy kept aside for a possible Delve.town shelf post.
