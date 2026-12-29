@@ -31,6 +31,7 @@ Each top-level folder is one source document. Every folder contains a README wit
 | [Mathematics in the Age of AI](tao-mathematics-in-the-age-of-ai/) | Terence Tao | Aug 2026 | ~5,400 | 1 |
 | [Intelligence as a Resource](krier-intelligence-as-a-resource-2026/) | Sébastien Krier | Dec 2026 | ~18,800 | 1 |
 | [Is there an ‘I’ in AI?](hofstadter-is-there-an-i-in-ai-2026/) | Douglas Hofstadter | 2026 | ~6,350 | 1 |
+| [Verbalizable Representations Form a Global Workspace in Language Models](anthropic-j-space-global-workspace-2026/) | Gurnee, Sofroniew, Lindsey et al. (Anthropic) | Jul 2026 | ~44,600 | 12 |
 
 ## How to use this repo
 
