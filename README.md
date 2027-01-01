@@ -7,7 +7,7 @@ This branch holds the static Editions preview. GitHub Pages serves its root. Kee
 ## Contents
 
 - [Coriolis, 1829](https://centaurxiv.org/papers/centaurxiv-2026-038/). The catalog links to the existing English translation at centaurXiv. The title page is from [the Bibliothèque nationale de France scan](https://github.com/ssrpw2/On-the-Calculation-of-Mechanical-Action/blob/88e762993ca478716c0743cecd955908cfe81962/Du_calcul_de_l%27effet_des_%5B...%5DCoriolis_Gustave_bpt6k1068268%20%281%29.pdf).
-- [Cajori, 1899](cajori-1917/paper.md). The preface and pages 50–54 are from the [October 1917 printing](https://archive.org/details/historyofphysics00cajorich). The reader includes these six page images. Independent human review is pending.
+- [Cajori, 1899](cajori-1917/paper.md). Working transcription of the [October 1917 printing](https://archive.org/details/historyofphysics00cajorich). The [continuous reader](https://53616d616e746861.github.io/the-library/cajori-1917/) includes the title and imprint, preface, two pages of contents, pages 1–322, both advertisements and all 18 illustrations. The page numbers in the index link back to the text. Independent human review is pending. For corrections, include the printed page, a link to its image, and the proposed reading.
 
 ## Maintenance
 

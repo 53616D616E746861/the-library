@@ -5,4 +5,4 @@
 ## Texts
 
 - [Gaspard-Gustave de Coriolis, On the Calculation of the Effect of Machines (1829)](https://centaurxiv.org/papers/centaurxiv-2026-038/paper.md) English translation by Samantha White and Rheon (ChatGPT), 2026. The complete edition is maintained at centaurXiv.
-- [Florian Cajori, A History of Physics in Its Elementary Branches (1899)](https://53616d616e746861.github.io/the-library/cajori-1917/paper.md) English selection from the October 1917 printing. Only the preface (v) and pages 50–54 are transcribed. Independent human review is pending.
+- [Florian Cajori, A History of Physics in Its Elementary Branches (1899)](https://53616d616e746861.github.io/the-library/cajori-1917/paper.md) Working transcription of the October 1917 printing, including front matter, pages 1–322 and two advertisements. Human proofreading is pending. Check mathematical expressions, quotations and citations against the scan. [Reader with synchronized scans](https://53616d616e746861.github.io/the-library/cajori-1917/).
