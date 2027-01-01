@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.55 Georgia, "Times New Roman", Times, serif; color: var(--fg); background: var(--bg); }
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: .2em; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+h1, h2, h3 { margin: 0; line-height: 1.18; font-weight: normal; }
+p { margin: 0; }
+.row, .catalog nav { display: flex; align-items: center; gap: 1.25rem; }
+.row { justify-content: space-between; }
+.catalog { max-width: 840px; margin: auto; padding: clamp(1.6rem,5.6vw,3.5rem) 1.5rem 2rem; }
+.catalog header { border-bottom: 1px solid var(--rule); padding-bottom: 1.75rem; }
+.catalog h1 { font-size: clamp(1.7rem,4vw,2.24rem); letter-spacing: -.015em; }
+.catalog h1 i { color: var(--link); }
+.tagline { font-size: 1.08rem; margin: .65rem 0 0; color: var(--muted); }
+.entry {
+  display: grid; grid-template-columns: 7.4rem 1fr; align-items: center;
+  gap: clamp(1.5rem,4vw,2.5rem); padding: 1.85rem 0; border-bottom: 1px solid var(--rule-subtle);
+}
+.entry:last-child { border-color: var(--rule); }
+.entry img {
+  display: block; height: 10.25rem; width: auto; margin: 0 auto;
+  box-shadow: 0 2px 5px #1112; outline: 1px solid #7774;
+}
+.kind { color: var(--muted); font: 500 .78rem/1.4 system-ui,sans-serif; letter-spacing: .075em; text-transform: uppercase; }
+.entry h2 { margin: .45rem 0 .22rem; font-size: clamp(1.28rem,2.8vw,1.55rem); text-wrap: balance; }
+.author { font-size: 1.075rem; }
+.detail { font-size: .98rem; color: var(--muted); margin: .32rem 0 .85rem; }
+.catalog nav { font-size: .96rem; flex-wrap: wrap; row-gap: .5rem; }
+.connection { padding: 1.8rem 0 2rem; }
+.connection h2 { font-size: 1.25rem; margin-bottom: .4rem; }
+.connection p { color: var(--fg-secondary); }
+.catalog footer { border-top: 1px solid var(--rule); color: var(--muted); padding: 1.2rem 0; }
+.catalog footer, .catalog footer nav { font-size: .9rem; }
+@media (max-width: 650px) {
+  .catalog { padding-inline: 5vw; }
+  .catalog header { padding-bottom: 1.25rem; }
+  .catalog h1 { font-size: clamp(1.44rem,6.8vw,1.85rem); }
+  .catalog .row { gap: .45rem; }
+  .tagline { font-size: 1rem; line-height: 1.45; }
+  .entry { align-items: start; grid-template-columns: 4.45rem 1fr; gap: .85rem; padding: 1.55rem 0; }
+  .entry img { height: 6.1rem; margin-top: .25rem; }
+  .entry h2 { font-size: 1.24rem; text-wrap: pretty; }
+  .entry .author { font-size: 1rem; }
+  .entry .detail { font-size: .93rem; margin-bottom: .7rem; line-height: 1.43; }
+  .catalog nav { gap: .35rem 1rem; font-size: .93rem; }
+  .kind { letter-spacing: .035em; font-size: .685rem; }
+}
+@media (max-width: 420px) {
+  .entry > div { display: contents; }
+  .entry { row-gap: .25rem; }
+  .entry > a { grid-row: 1/4; }
+  .entry h2 { margin: .15rem 0; }
+  .entry .detail, .entry nav { grid-column: 1/-1; }
+  .entry .detail { margin: .65rem 0 .4rem; }
+  .entry .author { line-height: 1.3; }
+  .catalog footer nav { gap: .75rem; }
+}

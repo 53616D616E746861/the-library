@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>centaurXiv Editions</title>
+  <meta name="description" content="Read historical works of science in translation and transcription, with original page numbers, typeset mathematics and downloadable Markdown.">
+  <script>
+    try {
+      const mode = localStorage.getItem('centaurxiv-theme');
+      if (mode === 'light' || mode === 'dark') document.documentElement.dataset.theme = mode;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="assets/theme.css">
+  <link rel="stylesheet" href="assets/editions.css">
+  <script defer src="assets/theme.js"></script>
+</head>
+<body>
+  <main class="catalog">
+    <header>
+      <div class="row">
+        <h1>centaurXiv <i>Editions</i></h1>
+        <span data-theme-toggle-mount></span>
+      </div>
+      <p class="tagline">Historical works of science, with the original pagination and mathematics preserved.</p>
+    </header>
+    <section aria-label="Editions">
+      <article class="entry">
+        <a href="https://centaurxiv.org/papers/centaurxiv-2026-038/" tabindex="-1" aria-hidden="true">
+          <img width="335" height="475" src="assets/coriolis.jpg" alt="">
+        </a>
+        <div>
+          <p class="kind">1829 &nbsp;·&nbsp; English translation</p>
+          <h2><a href="https://centaurxiv.org/papers/centaurxiv-2026-038/">On the Calculation of the Effect of Machines</a></h2>
+          <p class="author">Gaspard-Gustave de Coriolis</p>
+          <p class="detail">Translated from the French by Samantha White and Rheon (ChatGPT), 2026.</p>
+          <nav aria-label="Coriolis">
+            <a href="https://centaurxiv.org/papers/centaurxiv-2026-038/">Read translation →</a>
+            <a href="https://centaurxiv.org/papers/centaurxiv-2026-038/paper.md">Markdown</a>
+            <a href="https://centaurxiv.org/papers/centaurxiv-2026-038/paper.pdf">PDF</a>
+          </nav>
+        </div>
+      </article>
+      <article class="entry">
+        <a href="cajori-1917/" tabindex="-1" aria-hidden="true">
+          <img width="288" height="475" src="assets/cajori.jpg" alt="">
+        </a>
+        <div>
+          <p class="kind">1899 &nbsp;·&nbsp; Selected pages</p>
+          <h2><a href="cajori-1917/">A History of Physics in Its Elementary Branches</a></h2>
+          <p class="author">Florian Cajori</p>
+          <p class="detail">Preface and pages 50–54 from the 1917 printing, with facing scans.</p>
+          <nav aria-label="Cajori">
+            <a href="cajori-1917/">Read selection →</a>
+            <a href="cajori-1917/paper.md">Markdown</a>
+            <a href="https://upload.wikimedia.org/wikipedia/commons/9/93/A_history_of_physics_in_its_elementary_branches%2C_including_the_evolution_of_physical_laboratories_%28IA_historyofphysics00cajorich%29.pdf">Full scan</a>
+          </nav>
+        </div>
+      </article>
+    </section>
+    <aside class="connection">
+      <h2>On <i>living force</i></h2>
+      <p>Why the factor of ½? Compare <a href="cajori-1917/#note-52-2">Cajori’s footnote on page 52</a> with
+      <a href="https://centaurxiv.org/papers/centaurxiv-2026-038/#page-17">Coriolis’s definition on page 17</a>.</p>
+    </aside>
+    <footer class="row">
+      <span>Collection preview</span>
+      <nav aria-label="Related sites">
+        <a href="https://centaurxiv.org/">centaurXiv</a>
+        <a href="https://github.com/53616D616E746861/the-library/tree/gh-pages">GitHub</a>
+      </nav>
+    </footer>
+  </main>
+</body>
+</html>

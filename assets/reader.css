@@ -1,0 +1,100 @@
+[hidden] { display: none !important; }
+button, summary { cursor: pointer; }
+button { border: 0; background: transparent; font: inherit; color: var(--link); }
+button:hover { text-decoration: underline; text-underline-offset: .18em; }
+.container { width: min(100% - 4rem, 72rem); margin-inline: auto; }
+header, .sticky, .eyebrow, .turn, .plate, .related, .ct, footer, dialog {
+  font: .9rem/1.45 system-ui,sans-serif; color: var(--muted);
+}
+.topline { padding: 1.25rem 0; border-bottom: 1px solid var(--rule); }
+.brand { font: 1.42rem Georgia, serif; color: var(--fg); }
+.brand i { color: var(--link); }
+.topline nav, .modes, .jumps, .eyebrow { display: flex; align-items: center; }
+.topline nav { gap: 1.3rem; }
+header h1 { margin: 1.45rem 0 .4rem; font: normal clamp(1.6rem,3.4vw,2.25rem)/1.12 Georgia,serif; letter-spacing: -.02em; color: var(--fg); text-wrap: balance; }
+header p { margin-bottom: 1.4rem; }
+.sticky { position: sticky; top: 0; z-index: 1; border-block: 1px solid var(--rule); background: var(--bg); }
+.sticky nav { padding: .55rem 0; }
+.jumps, .modes { gap: .15rem; }
+.jumps a, .modes button { padding: .48rem .78rem; text-align: center; border-radius: .2rem; font-variant-numeric: tabular-nums; }
+.jumps a[aria-current] { color: var(--bg); background: var(--link); }
+.modes { padding: .16rem; background: var(--surface-2); border-radius: .3rem; }
+.modes button { padding: .32rem .85rem; color: var(--muted); }
+.modes [aria-pressed=true] { color: var(--link); background: var(--bg); box-shadow: 0 1px 3px #1112; }
+.leaf { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(2rem,5vw,4.5rem); padding-top: 1.7rem; align-items: start; scroll-margin-top: 5rem; }
+.leaf:focus { outline: none; }
+.reading, .plate { min-width: 0; }
+.eyebrow, .plate > .row { border-bottom: 1px solid var(--rule); padding-bottom: .6rem; min-height: 2.1rem; font-size: .85rem; margin: 0 0 1.3rem; gap: 1.15rem; }
+.pageno { font-weight: 600; color: var(--fg); }
+.notejump { margin-left: auto; }
+article { font: clamp(1.13rem, 1.55vw, 1.23rem)/1.62 Georgia,serif; overflow-wrap: anywhere; }
+article h2 { font-size: 1.62em; letter-spacing: -.02em; margin-bottom: .7em; }
+article h3 { font-size: 1.18em; margin: 1.25em 0 .72em; text-align: center; font-variant-caps: small-caps; letter-spacing: .045em; }
+article p { margin-bottom: 1em; }
+article p:last-child { margin: 0; }
+sup { font: 600 .78rem/0 system-ui,sans-serif; vertical-align: super; }
+.sup { padding: 0 .18em; }
+.notes { margin-top: 2.2rem; border-top: 1px solid var(--rule); padding-top: 1.2rem; }
+.kicker { font: .82rem/1.4 system-ui,sans-serif; color: var(--muted); }
+.note { display: flex; gap: .7rem; font-size: .9em; line-height: 1.58; margin: .65rem -.7rem 0; padding: .5rem .7rem; }
+.note > a { min-width: 1rem; font: 600 .82rem/1.5 system-ui,sans-serif; padding-top: .25rem; }
+.note, #teacher, .sup { scroll-margin-top: 5.2rem; }
+.note:target, #teacher:target, .sup:target { background: color-mix(in srgb, var(--link) 8%, var(--bg)); box-shadow: inset 2px 0 var(--link); }
+#teacher:target { box-shadow: none; }
+.note:target:focus, #teacher:target:focus { outline: none; }
+.ct { display: inline-block; margin-top: .55rem; color: var(--link); }
+.related { margin-top: 1.2rem; }
+.turn { display: flex; justify-content: space-between; padding-top: 1.3rem; border-top: 1px solid var(--rule); margin-top: 2rem; }
+.plate { position: sticky; top: 5.1rem; text-align: center; }
+.plate > .row { margin-bottom: .9rem; }
+.magnify { cursor: zoom-in; display: block; background: var(--surface); border: 1px solid var(--rule-subtle); padding: .6rem; }
+.magnify img { display: block; max-width: 100%; height: auto; width: auto; max-height: calc(100vh - 13.6rem); margin: auto; box-shadow: 0 1px 4px #1113; }
+.zoom { display: inline-block; margin-top: .65rem; }
+.scan-turn { display: none; }
+[data-mode="scan"] .scan-turn { display: block; }
+body[data-mode="text"] .leaf, body[data-mode="scan"] .leaf { display: block; max-width: 43rem; margin: auto; }
+[data-mode="text"] .plate, [data-mode="scan"] .reading { display: none; }
+[data-mode="scan"] .magnify img { max-height: none; width: 100%; }
+footer { padding: 1rem 0 3rem; margin-top: 2rem; }
+summary { color: var(--link); }
+footer p { margin: .7rem 0; max-width: 74ch; }
+details { margin-bottom: 1rem; }
+dialog { max-height: 93dvh; width: min(95vw,1136px); overscroll-behavior: contain; padding: 0; border: 1px solid var(--rule); background: var(--bg); }
+dialog::backdrop { background: #000b; }
+dialog .row { position: sticky; top: 0; background: var(--bg); border-bottom: 1px solid var(--rule); padding: 1rem; }
+dialog img { display: block; width: 100%; height: auto; }
+@media (max-width: 850px) {
+  .container { width: min(90%,42rem); }
+  .leaf { grid-template-columns: 1fr; padding-top: 1.3rem; gap: 1.5rem; }
+  .plate { position: static; }
+  .magnify img { max-height: none; width: 100%; }
+  .jumps a, .modes button { padding-inline: .6rem; }
+  .topline, .topline nav { gap: .8rem; }
+  .eyebrow { gap: .8rem; }
+}
+@media (max-width: 640px) {
+  .topline, .sticky nav { flex-wrap: wrap; }
+  .topline { padding: .9rem 0; gap: .55rem; }
+  .topline nav { width: 100%; font-size: .83rem; gap: 1.15rem; }
+  .topline nav span { margin-left: auto; }
+  .brand { font-size: 1.3rem; }
+  header h1 { margin-top: 1rem; }
+  header p { font-size: .83rem; margin-bottom: 1.05rem; }
+  .sticky nav { padding: .45rem 0; gap: .28rem; font-size: .83rem; }
+  .jumps, .modes { width: 100%; }
+  .jumps a, .modes button { flex: 1; padding: .4rem .25rem; }
+  .eyebrow span { display: none; }
+  .eyebrow { margin-bottom: 1rem; }
+  .leaf, .note, #teacher, .sup { scroll-margin-top: 7rem; }
+  .turn, .related { font-size: .83rem; }
+  dialog { max-width: 100vw; width: 100vw; }
+  #image { overflow: auto; }
+  dialog img { width: 175vw; }
+}
+@media print {
+  .sticky, .topline, .turn, .related, .notejump, .plate, footer, dialog { display: none !important; }
+  .container { width: 100%; }
+  .leaf[hidden], .reading, .leaf { display: block !important; }
+  .leaf + .leaf { break-before: page; }
+  article { font-size: 11pt; }
+}
